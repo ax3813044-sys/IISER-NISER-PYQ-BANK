@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "description": "Verified-source register for IISER IAT and NEST. Empty arrays mean no converted CBT questions have yet been quality-checked.",
+  "exams": {
+    "IAT": {
+      "years": {
+        "2023": {
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Mathematics",
+            "Physics"
+          ],
+          "papers": [
+            {
+              "language": "English",
+              "url": "https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2023_english"
+            }
+          ],
+          "answer_key": null
+        },
+        "2024": {
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Mathematics",
+            "Physics"
+          ],
+          "papers": [
+            {
+              "language": "English",
+              "url": "https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2024_english"
+            },
+            {
+              "language": "Hindi",
+              "url": "https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2024_hindi"
+            }
+          ],
+          "answer_key": null
+        }
+      }
+    },
+    "NEST": {
+      "official_index": "https://www.nestexam.in/",
+      "years": {
+        "2025": {
+          "answer_key": "https://nestexam.in/qnsans/NEST_2025_QA_v2.pdf",
+          "papers": [],
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      }
+    }
+  }
+}
