@@ -1,53 +1,32 @@
 # IISER IAT + NEST Previous-Year Question Bank
 
-A source-linked archive layout for IISER Aptitude Test (IAT) and NEST previous-year papers, answer keys and NewtCBT-ready practice sets.
+A year-wise source catalogue for IISER Aptitude Test (IAT) and NEST papers, plus dedicated folders for NewtCBT-exported test packages.
 
-## Contents
+## Browse the paper catalogue
 
-- `IAT/` — IISER Aptitude Test papers and answer keys, organised by year.
-- `NEST/` — NEST papers and answer keys, organised by year.
-- `metadata/` — source register and import manifest.
-- `newtcbt/` — NewtCBT packaging notes and sample manifest.
+- **[IAT year-wise papers](IAT/README.md)** — known paper years: 2017–2019 and 2021–2026. 2020 is not listed as a paper year in the current archive indexes.
+- **[NEST year-wise papers](NEST/README.md)** — official archive index lists 2008–2026.
+- **[Source register](metadata/sources.csv)** and [machine-readable catalogue](metadata/papers.json).
 
-## Important
+## NewtCBT repository integration
 
-This repository starts as an organised index and import scaffold. A year is marked **available** only after its paper/answer key has been verified from a public source and added. Do not treat a placeholder as an actual paper.
+- [NewtCBT import instructions](newtcbt/IMPORT.md)
+- [NewtCBT package folders](newtcbt-bundles/)
 
-## Official starting points
+**Important:** NewtCBT's External Sources feature indexes NewtCBT-compatible `.newt`, `.zip`, and `.newtbundle` packages. The year-wise catalogue links to source papers, but source PDFs and Markdown pages are not themselves launchable CBT tests. Each paper must be imported into NewtCBT, checked against its official key, and exported as a NewtCBT package before it appears as a test in External Sources.
 
-- IISER Admissions: https://www.iiseradmission.in/
-- NEST: https://www.nestexam.in/
-- NEST previous-year question papers: https://www.nestexam.in/previous_year_question_papers.html
-
-Use the official portal for the latest notices, papers and answer keys. Third-party mirrors should be clearly labelled and linked to their original source where possible.
-
-## Folder convention
+## Folder layout
 
 ```text
-IAT/
-  2026/
-    paper-source.md
-    answer-key-source.md
-  2025/
-    ...
-NEST/
-  2026/
-    paper-source.md
-    answer-key-source.md
-  2025/
-    ...
-metadata/
-  sources.csv
-  papers.json
-newtcbt/
-  IMPORT.md
-  manifest.example.json
+IAT/<year>/source.md
+NEST/<year>/source.md
+metadata/sources.csv
+metadata/papers.json
+newtcbt/IMPORT.md
+newtcbt-bundles/IAT/   # put exported .zip/.newt files here
+newtcbt-bundles/NEST/  # put exported .zip/.newt files here
 ```
 
-## NewtCBT
+## Copyright and accuracy
 
-See [NewtCBT import notes](newtcbt/IMPORT.md). Import compatibility depends on the format accepted by your NewtCBT instance. Keep original PDFs alongside converted question data; conversion should be checked against the source paper before use.
-
-## Copyright and attribution
-
-Prefer official public downloads and links. Do not redistribute copyrighted PDFs unless the issuing body or licence permits redistribution. Where redistribution is not permitted, store metadata and source URLs instead of copying the file.
+The catalogue links to official or publicly accessible source records; it does not mirror third-party PDFs. Respect each publisher's terms. Always verify extracted questions, options, diagrams, answer order, and marking rules against the source before using a converted test.
