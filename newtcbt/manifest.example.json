@@ -1,0 +1,27 @@
+{
+  "name": "IAT 2024 - sample metadata only",
+  "exam": "IAT",
+  "year": 2024,
+  "language": "English",
+  "duration_minutes": null,
+  "subjects": [
+    "Biology",
+    "Chemistry",
+    "Mathematics",
+    "Physics"
+  ],
+  "marking_scheme": {
+    "correct": null,
+    "incorrect": null,
+    "unanswered": null
+  },
+  "source": {
+    "paper": "https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2024_english",
+    "answer_key": null
+  },
+  "questions": [],
+  "validation": {
+    "status": "not_converted",
+    "note": "No question data included. This is not a NewtCBT-ready import file."
+  }
+}
