@@ -1,32 +1,38 @@
-# NewtCBT import workflow
+# NewtCBT External Sources — setup and package workflow
 
-NewtCBT's documented workflow supports test ZIP packages and GitHub External Sources. The External Sources feature lets you link a GitHub repository and organise ZIP packages in folders; NewtCBT can then pull available tests dynamically. See the [NewtCBT changelog](https://www.newtcbt.in/changelog) for the External Sources and bundle-import release notes.
+## What NewtCBT will display
 
-## Recommended repository layout
+NewtCBT's External tab is for public GitHub repositories containing NewtCBT-compatible **`.newt` / `.zip` test packages** and **`.newtbundle` playlists**. A plain PDF, CSV, JSON catalogue, or Markdown source page is not a launchable test. See [All Tests & Bundles docs](https://www.newtcbt.in/docs/tests-hub) and [NewtCBT changelog](https://www.newtcbt.in/changelog).
 
-Store each validated NewtCBT test ZIP in a predictable folder, for example:
+## Repository to connect
 
-```text
-newtcbt-bundles/
-  IAT/
-    IAT-2024-English.zip
-    IAT-2023-English.zip
-  NEST/
-    NEST-2025.zip
-    NEST-2024.zip
-```
+Public repository:
+https://github.com/ax3813044-sys/IISER-NISER-PYQ-BANK
 
-## Workflow
+In NewtCBT:
+1. Open **All Tests** (`/tests`).
+2. Open the **External** tab (`/tests/external`).
+3. Add/connect a public GitHub repository and select the folders you want to browse.
+4. Use the folders `newtcbt-bundles/IAT` and `newtcbt-bundles/NEST` as the package locations.
 
-1. Obtain the paper and answer key from the official exam portal or a clearly attributed public source.
-2. In NewtCBT, use its PDF-to-CBT workflow to convert the question paper. Keep the answer-key PDF available for checking and correcting answers in Review Content.
-3. Check every question, option, diagram, mathematical expression, section, and marking rule against the original paper and official key. Be especially careful with shuffled question/option order.
-4. Export or download the completed test as a NewtCBT test ZIP using the platform's own export/share workflow.
-5. Put that ZIP in the matching `newtcbt-bundles/<exam>/` folder in this repository.
-6. In NewtCBT, open Dashboard → External Sources and add this public GitHub repository. Use the repository's folder structure to browse the test packages.
+## How each paper becomes a test
 
-## Important status note
+1. Open the year catalogue in `IAT/` or `NEST/` and open the source paper.
+2. On NewtCBT, open [PDF to CBT](https://www.newtcbt.in/generate). Upload the question-paper PDF and its official answer key when available.
+3. Generate the test. Review every extracted question, option, diagram, formula, answer, section, and marking rule against the source. Correct any extraction or key mismatch in Review Content / Pre-Test Setup.
+4. Save the test, then use NewtCBT's own Share/Export workflow to download its test `.zip` or `.newt` package.
+5. Upload that exported package to the matching folder:
+   - `newtcbt-bundles/IAT/`
+   - `newtcbt-bundles/NEST/`
+6. Refresh the External tab. The exported test should then be available from the connected repository.
 
-The current repository contains source indexes and setup documentation only. It does **not** yet contain converted NewtCBT ZIPs or verified question-by-question data. The example JSON file is metadata documentation, not an importable NewtCBT test.
+## Package status
 
-See [NewtCBT changelog](https://www.newtcbt.in/changelog) and [Pre-Test Setup documentation](https://www.newtcbt.in/docs/pre-test-setup) for current platform features.
+The repository currently has the year-wise source catalogue and the correct NewtCBT folder structure. **It does not yet contain converted CBT packages.** The package folders contain instructions only until a test is generated and exported by NewtCBT. I cannot manufacture a valid NewtCBT package from a PDF without running its extraction/review/export workflow, and I will not fabricate questions or answers.
+
+## Official NewtCBT references
+
+- [All Tests & External GitHub repos](https://www.newtcbt.in/docs/tests-hub)
+- [PDF to CBT generation and package import](https://www.newtcbt.in/docs/generating-tests)
+- [Sharing tests and GitHub CDN links](https://www.newtcbt.in/docs/sharing-tests)
+- [Changelog: External Sources](https://www.newtcbt.in/changelog)
