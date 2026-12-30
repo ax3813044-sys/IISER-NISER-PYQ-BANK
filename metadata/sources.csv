@@ -1,7 +1,19 @@
 exam,year,resource,source_url,source_type,status,notes
-IAT,2024,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2024_english,NDLI catalogue,verified-link,Open access record
-IAT,2024,Hindi question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2024_hindi,NDLI catalogue,verified-link,Open access record
-IAT,2023,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2023_english,NDLI catalogue,verified-link,Open access record
-IAT,2017-2025,Year-wise paper index,https://admission.aglasem.com/iiser-aptitude-test-question-papers/,Third-party index,review-required,Verify each paper and key independently
-NEST,2008-2026,Official previous questions index,https://www.nestexam.in/,Official portal,official-index,Year links and keys shown on official portal
-NEST,2025,Answer key,https://nestexam.in/qnsans/NEST_2025_QA_v2.pdf,Official PDF,verified-link,Check version and question order before using
+IAT,2026,English paper with final key,https://www.pyqsathi.com/papers/iiser-iat-2026-question-paper-with-final-answer-key-english/,Public index citing official source,verified-source-record,Original file remains with publisher
+IAT,2026,Year page and answer-key status,https://admission.aglasem.com/iiser-aptitude-test-2026-question-paper/,Third-party index,verified-index,Reports answer keys available and paper status
+IAT,2025,Year-wise paper index,https://admission.aglasem.com/iiser-aptitude-test-question-papers/,Third-party index,verified-index,Verify each linked file before conversion
+IAT,2024,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2024_english,NDLI catalogue,open-access-record,English
+IAT,2024,Hindi question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2024_hindi,NDLI catalogue,open-access-record,Hindi
+IAT,2023,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2023_english,NDLI catalogue,open-access-record,English
+IAT,2023,Hindi question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2023_hindi,NDLI catalogue,open-access-record,Hindi
+IAT,2022,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2022_english,NDLI catalogue,open-access-record,English
+IAT,2022,Hindi question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2022_hindi,NDLI catalogue,open-access-record,Hindi
+IAT,2021,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2021_english,NDLI catalogue,open-access-record,English
+IAT,2021,Hindi question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2021_hindi,NDLI catalogue,open-access-record,Hindi
+IAT,2019,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2019_english,NDLI catalogue,open-access-record,English
+IAT,2018,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2018_english,NDLI catalogue,open-access-record,English
+IAT,2017,English question paper,https://ndl.iitkgp.ac.in/cd_document/iat/iat_iiser/iat_question_paper_2017_english,NDLI catalogue,open-access-record,English
+IAT,2017-2025,Year-wise paper index,https://admission.aglasem.com/iiser-aptitude-test-question-papers/,Third-party index,verified-index,2017-2019 and 2021-2025 are listed
+NEST,2008-2026,Official previous questions archive,https://www.nestexam.in/,Official portal,official-index,Select year under Previous NEST Questions with Answers/Keys
+NEST,2026,Final answer keys,https://www.nestexam.in/qnsans/NEST-26.pdf,Official PDF,verified-link,Answer key; verify question sequence
+NEST,2025,Answer key,https://nestexam.in/qnsans/NEST_2025_QA_v2.pdf,Official PDF,verified-link,Check version and question order before use
