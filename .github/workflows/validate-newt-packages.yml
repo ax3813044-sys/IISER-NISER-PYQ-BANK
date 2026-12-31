@@ -1,0 +1,94 @@
+name: Validate NewtCBT packages
+
+on:
+  push:
+    paths:
+      - "IAT/**/*.newt"
+      - "IAT/**/*.zip"
+      - "NEST/**/*.newt"
+      - "NEST/**/*.zip"
+      - "newtcbt-bundles/**/*.newtbundle"
+      - ".github/workflows/validate-newt-packages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate packages and build index
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import pathlib
+          import zipfile
+
+          roots = [pathlib.Path("IAT"), pathlib.Path("NEST"), pathlib.Path("newtcbt-bundles")]
+          extensions = {".newt", ".zip", ".newtbundle"}
+          packages = []
+          errors = []
+
+          for root in roots:
+              if not root.exists():
+                  continue
+              for path in sorted(root.rglob("*")):
+                  if not path.is_file() or path.suffix.lower() not in extensions:
+                      continue
+                  item = {
+                      "path": path.as_posix(),
+                      "name": path.name,
+                      "size_bytes": path.stat().st_size,
+                      "format": path.suffix.lower(),
+                  }
+                  try:
+                      with zipfile.ZipFile(path) as archive:
+                          bad_member = archive.testzip()
+                          item["zip_valid"] = bad_member is None
+                          item["file_count"] = len(archive.namelist())
+                          if bad_member:
+                              errors.append(f"{path}: corrupt member {bad_member}")
+                      if not item["zip_valid"]:
+                          item["status"] = "invalid"
+                      else:
+                          item["status"] = "valid_archive"
+                  except (zipfile.BadZipFile, OSError) as exc:
+                      item["zip_valid"] = False
+                      item["status"] = "invalid"
+                      item["error"] = str(exc)
+                      errors.append(f"{path}: {exc}")
+                  packages.append(item)
+
+          pathlib.Path("metadata/package-index.json").write_text(
+              json.dumps({
+                  "generated_by": "GitHub Actions",
+                  "note": "Archive validation only; encrypted test contents and answer accuracy are not inspected.",
+                  "package_count": len(packages),
+                  "packages": packages,
+              }, indent=2) + "\\n",
+              encoding="utf-8",
+          )
+
+          print(f"Found {len(packages)} package(s).")
+          for package in packages:
+              print(f'{package["status"]}: {package["path"]} ({package["size_bytes"]} bytes)')
+          if errors:
+              raise SystemExit("\\n".join(errors))
+          PY
+
+      - name: Commit package index
+        run: |
+          if git diff --quiet -- metadata/package-index.json; then
+            echo "Package index unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metadata/package-index.json
+          git commit -m "chore: refresh NewtCBT package index"
+          git push
