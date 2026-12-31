@@ -1,0 +1,3 @@
+# IAT Markdown transcriptions
+
+The 2024 and 2025 papers have machine-readable Markdown transcriptions in their year folders (`2024/transcription.md` and `2025/transcription.md`). These are **transcription/source files, not runnable NewtCBT packages**. The source PDFs contain diagrams, equations, and some option structures as embedded images; entries flagged for visual checking are not fully verified. NewtCBT External Sources requires a NewtCBT-exported `.newt` or `.zip` test package, so these Markdown files will not appear as launchable tests until converted and exported through a supported NewtCBT workflow.
